@@ -62,8 +62,8 @@ Backend trung tâm chịu trách nhiệm:
 
 - **computer-monitoring-client:** C#, Winforms, AntD.
 - **computer-monitoring-desktop:** C#, Winforms, AntD.  
-- **computer-monitoring-server:** C# 
-- **computer-monitoring-web-ui:** React, TypeScript, TailwindCSS  
+- **computer-monitoring-server:** ASP.NET Core, WebSocket.
+- **computer-monitoring-web-ui:** React, TypeScript, TailwindCSS . 
 
 ---
 
