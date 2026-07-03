@@ -1,0 +1,12 @@
+[submodule "server"]
+	path = server
+	url = https://github.com/nkdkhtl/computer-monitoring-server.git
+[submodule "desktop"]
+	path = desktop
+	url = https://github.com/nkdkhtl/computer-monitoring-desktop.git
+[submodule "web-ui"]
+	path = web-ui
+	url = https://github.com/nkdkhtl/computer-monitoring-web-ui.git
+[submodule "client"]
+	path = client
+	url = https://github.com/nkdkhtl/computer-monitoring-client.git
